@@ -1,0 +1,8 @@
+/* src/index.css */
+@import "./styles.css";
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #f0f4f8, #d9e2ec);
+}

@@ -1,0 +1,65 @@
+/* src/styles.css */
+.app-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.qr-container {
+  background-color: white;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  width: 100%;
+  max-width: 400px;
+}
+
+.qr-container h1 {
+  color: #2b6cb0;
+  margin-bottom: 20px;
+}
+
+.qr-container input {
+  width: 100%;
+  padding: 12px 10px;
+  font-size: 16px;
+  margin-bottom: 20px;
+  border: 1px solid #cbd5e0;
+  border-radius: 8px;
+}
+
+.qr-preview {
+  padding: 20px;
+  background-color: #f8fafc;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  min-height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.qr-container button {
+  padding: 12px 20px;
+  background-color: #2b6cb0;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.qr-container button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.qr-container a {
+  display: block;
+  margin-top: 15px;
+  color: #2b6cb0;
+  font-size: 14px;
+}
